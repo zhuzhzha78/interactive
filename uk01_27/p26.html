@@ -25,6 +25,7 @@
     font-weight: 400;
     line-height: 9px;
   }
+
   .slider {
     position: relative;
     display: flex;
@@ -76,8 +77,7 @@
     padding: 20px 43px;
     font-family: 'bureausans-light', 'Segoe UI', Tahoma, sans-serif;
     font-size: 16px;
-	line-height: 22px;
-   /* line-height: 1.6; */
+    line-height: 22px;
     color: #1a1a1a;
     white-space: pre-wrap;
     word-wrap: break-word;
@@ -114,8 +114,6 @@
 
   .slider__wrapper {
     max-width: 1200px;
-   /* margin: 40px auto; 
-    padding: 0 20px;*/
   }
 </style>
 </head>
@@ -126,7 +124,7 @@
 
     <button class="slider__arrow" id="arrowLeft" aria-label="Назад">
       <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M19 6 L10 15 L19 24" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M19 6 L10 15 L19 24" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </button>
 
@@ -135,61 +133,62 @@
 
         <div class="slider__slide">
           <div><b><big>Как сформулировать условия договора о&nbsp;требованиях к&nbsp;субподрядчикам</big></b>
+
 «Генподрядчик привлекает субподрядчиков по&nbsp;критериям приложения №&nbsp;__ и&nbsp;до&nbsp;начала их&nbsp;работ передает документы по&nbsp;перечню этого приложения. Требования к&nbsp;субподрядчикам соблюдаются весь период работ. Об&nbsp;утрате соответствия Генподрядчик уведомляет Заказчика в&nbsp;течение двух рабочих дней с&nbsp;момента, когда узнал или должен был узнать об&nbsp;этом. В&nbsp;течение десяти рабочих дней после получения обоснованного требования Заказчика Генподрядчик устраняет несоответствие либо заменяет субподрядчика за&nbsp;свой счет. При&nbsp;утрате обязательного разрешения соответствующие ­работы прекращаются немедленно. Генподрядчик обязан включить в&nbsp;договор субподряда условия, позволяющие исполнить эти обязанности. Если в&nbsp;срок, установленный настоящим пунктом, соответствие не&nbsp;восстановлено и&nbsp;субподрядчик не&nbsp;заменен, Генподрядчик уплачивает __&nbsp;руб. за&nbsp;каждый день просрочки, но&nbsp;не&nbsp;более __&nbsp;руб.».
         </div></div>
 
-        <div class="slider__slide">
+         <div class="slider__slide">
           <div><b><big>Как сформулировать условия договора о&nbsp;согласовании субподрядчиков</big></b> 
+
 <b>Обязанность заранее согласовать субподрядчика с&nbsp;заказчиком</b>
 «За&nbsp;десять рабочих дней до&nbsp;предполагаемого заключения договора субподряда Генпод­рядчик направляет Заказчику заявку с&nbsp;указанием кандидатуры субподрядчика, состава и&nbsp;объема работ и&nbsp;документами по&nbsp;приложению №&nbsp;__. В&nbsp;течение пяти рабочих дней со&nbsp;дня получения заявки Заказчик письменно согласовывает кандидатуру, направляет мотивированный отказ со&nbsp;ссылкой на&nbsp;критерии приложения №&nbsp;__ либо однократно запрашивает недостающие документы. Генподрядчик представляет запрошенные документы в&nbsp;течение пяти рабочих дней. До&nbsp;письменного согласования заключение договора субподряда и&nbsp;допуск субподрядчика к&nbsp;работам запрещены. Молчание Заказчика, выдача пропусков и&nbsp;участие его&nbsp;работников в&nbsp;совещаниях не&nbsp;считаются согласованием. Согласование не&nbsp;освобождает Генподрядчика от&nbsp;ответственности за&nbsp;исполнение Договора. Заказчик вправе отозвать согласие при выявлении несоответствия субподрядчика установленным требованиям».</div>
-        </div></div>
+        </div>
 
         <div class="slider__slide">
           <div><b><big>Как сформулировать условие договора о&nbsp;привлечении конкретного субподрядчика</big></b> 
+
 «Для работ по&nbsp;__ Генподрядчик привлекает ООО&nbsp;«_», ИНН&nbsp;__. Генподрядчик обеспечивает выполнение и&nbsp;сдачу всех работ по&nbsp;договору и&nbsp;отвечает за&nbsp;работы этого субподрядчика как за&nbsp;собственные. При&nbsp;отказе кандидата заключить договор или возникновении препятствий к&nbsp;надлежащему исполнению Генподрядчик немедленно уведомляет Заказчика и&nbsp;предлагает замену. Заказчик в&nbsp;течение пяти рабочих дней после получения предложения письменно согласовывает замену или отказывает со&nbsp;ссылкой на&nbsp;конкретный критерий приложения №&nbsp;__».
 		  </div></div>
-
-      
 
       </div>
     </div>
 
     <button class="slider__arrow" id="arrowRight" aria-label="Вперёд">
       <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M11 6 L20 15 L11 24" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M11 6 L20 15 L11 24" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </button>
 
   </div>
 
-  <div class="slider__dots" id="dots">
-    <button class="slider__dot slider__dot--active" data-index="0" aria-label="Слайд 1"></button>
-    <button class="slider__dot" data-index="1" aria-label="Слайд 2"></button>
-    <button class="slider__dot" data-index="2" aria-label="Слайд 3"></button>
-  </div>
+  <div class="slider__dots" id="dots"></div>
 </div>
 
 <script>
 (function () {
   var track = document.getElementById('track');
   var slides = track.querySelectorAll('.slider__slide');
-  var dots = document.querySelectorAll('.slider__dot');
+  var dotsBox = document.getElementById('dots');
   var arrowLeft = document.getElementById('arrowLeft');
   var arrowRight = document.getElementById('arrowRight');
   var current = 0;
   var total = slides.length;
+  var dots = [];
 
-  // Replace literal \n with actual line breaks
-  slides.forEach(function (slide) {
-    var p = slide.querySelector('p');
-    if (p) {
-      p.innerHTML = p.textContent.replace(/\\n/g, '<br>');
-    }
-  });
+  // Точки создаются автоматически по числу слайдов
+  for (var i = 0; i < total; i++) {
+    var d = document.createElement('button');
+    d.className = 'slider__dot';
+    d.setAttribute('aria-label', 'Слайд ' + (i + 1));
+    (function (idx) {
+      d.addEventListener('click', function () { goTo(idx); });
+    })(i);
+    dotsBox.appendChild(d);
+    dots.push(d);
+  }
 
-  // Equalise slide heights by the tallest
+  // Выравнивание высоты слайдов по самому высокому
   function equaliseHeights() {
-    // Reset heights to auto to measure natural content
     slides.forEach(function (s) { s.style.minHeight = ''; });
     var maxH = 0;
     slides.forEach(function (s) {
@@ -214,26 +213,17 @@
   arrowLeft.addEventListener('click', function () { goTo(current - 1); });
   arrowRight.addEventListener('click', function () { goTo(current + 1); });
 
-  dots.forEach(function (dot) {
-    dot.addEventListener('click', function () {
-      goTo(parseInt(dot.getAttribute('data-index'), 10));
-    });
-  });
-
-  // Keyboard support
   document.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowLeft') goTo(current - 1);
     if (e.key === 'ArrowRight') goTo(current + 1);
   });
 
-  // Recalculate on resize
   var resizeTimer;
   window.addEventListener('resize', function () {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(equaliseHeights, 100);
   });
 
-  // Init
   equaliseHeights();
   goTo(0);
 })();
